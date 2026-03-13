@@ -1,0 +1,33 @@
+﻿<Page
+    x:Class="AylanWifiGame.EndPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:AylanWifiGame"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="#0A0F2A">
+
+    <Grid Background="#0A0F2A">
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Padding="20">
+
+            <TextBlock x:Name="FinalScoreText" Text="Score final : 0" FontSize="40" Foreground="Orange" HorizontalAlignment="Center"/>
+            <TextBlock Text="Indisponible" FontSize="30" Foreground="Red" HorizontalAlignment="Center"/>
+
+            <TextBlock Text="💬 Motivation de la famille et Mourad 💬" FontSize="28" Foreground="LightBlue" TextAlignment="Center" Margin="0,20"/>
+            <TextBlock Text="Maryam : 'Continue à coder, Ryan !'" FontSize="22" Foreground="White"/>
+            <TextBlock Text="Khalid : 'Si tu continues comme ça, tu vas hacker le Mazagan !'" FontSize="22" Foreground="White"/>
+            <TextBlock Text="Aylan : 'Wi-Fiiii !'" FontSize="22" Foreground="White"/>
+            <TextBlock Text="Yulyan : 'Moi aussi je veux jouer !'" FontSize="22" Foreground="White"/>
+            <TextBlock Text="Rida : 'Tu es le meilleur, cousin !'" FontSize="22" Foreground="White"/>
+            <TextBlock Text="Mourad : 'La physique et la logique, c'est pareil que le code !'" FontSize="22" Foreground="White"/>
+
+            <TextBlock Text="🏆 Classement familial 🏆" FontSize="28" Foreground="Yellow" Margin="20,20,20,0"/>
+            <TextBlock Text="1️⃣ Ryan" FontSize="24" Foreground="Orange"/>
+            <TextBlock Text="2️⃣ Yulyan" FontSize="24" Foreground="LightGreen"/>
+            <TextBlock Text="3️⃣ Aylan" FontSize="24" Foreground="Gold"/>
+
+            <Button Content="Rejouer" FontSize="28" Width="200" Click="ReplayButton_Click" Margin="20" Foreground="White"/>
+        </StackPanel>
+    </Grid>
+</Page>
